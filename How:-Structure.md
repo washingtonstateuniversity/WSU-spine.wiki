@@ -9,11 +9,10 @@
 ## Binder
 * Classes related to sizing and grid behavior are attached here.
 * The Spine framework, in addition to the media queries that control the majority of responsive behavior, automatically appends size classes to the binder to allow for alternate styling and displaying at different window widths. Unlike the media queries, these classes are device-width agnostic.
-* The `#binder` is intended to constrain content to, by default, 990px wide. And additionally, to each descending breakpoint.
+* The `#binder` is intended to constrain content to, by default, 990px wide. And additionally, for fixed widths, to constrain content at each descending breakpoint.
 
 ## Main
 * Main serves the needs of accessibility and contains a page's `main` content.
 * Along with the `#binder`, responsive flexing and folding depends upon the `main` element.
-
 
 
