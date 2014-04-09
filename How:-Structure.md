@@ -1,0 +1,19 @@
+## Body
+* Like html, the Spine framework leaves the body tag alone for overriding, manipulation and tagging by end user CMS's and plugins.
+
+## Jacket
+* Classes for  inheritable styling are attached here.
+* The jacket is intended to fill the width.
+* Top-of-page content like billboards that need to fill the width can easily be placed here and will not be constrained or respond to responsive classes.
+
+## Binder
+* Classes related to sizing and grid behavior are attached here.
+* The Spine framework, in addition to the media queries that control the majority of responsive behavior, automatically appends size classes to the binder to allow for alternate styling and displaying at different window widths. Unlike the media queries, these classes are device-width agnostic.
+* The `#binder` is intended to constrain content.
+
+## Main
+* Main serves the needs of accessibility and contains a page's `main` content.
+* Responsive flexing and folding depends upon the `main` element.
+
+
+
