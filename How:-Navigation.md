@@ -17,3 +17,5 @@ To alter the text used for the "Overview" page, provide an alternate title.
             <li>Subpage</li>
         </ul>
     </li>
+
+Add .homeless to #spine in cases when there is no home link.
