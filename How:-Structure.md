@@ -13,7 +13,7 @@
 
 ## Main
 * Main serves the needs of accessibility and contains a page's `main` content.
-* Responsive flexing and folding depends upon the `main` element.
+* Along with the `#binder`, responsive flexing and folding depends upon the `main` element.
 
 
 
