@@ -1,9 +1,9 @@
 ## Body
-* Like html, the Spine framework leaves the body tag alone for overriding, manipulation and tagging by end user CMS's and plugins.
+* Like `html`, the Spine framework leaves the body tag alone for overriding, manipulation and tagging by end user CMS's and plugins.
 
 ## Jacket
-* Classes for  inheritable styling are attached here.
-* The jacket is intended to fill the window width.
+* Classes for inheritable styling are attached here.
+* The `#jacket` is intended to fill the window width.
 * Top-of-page content like billboards that need to fill the width can easily be placed here and will not be constrained or respond to responsive classes.
 
 ## Binder
