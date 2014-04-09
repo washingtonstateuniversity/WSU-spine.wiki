@@ -3,7 +3,7 @@
 
 ## Jacket
 * Classes for  inheritable styling are attached here.
-* The jacket is intended to fill the width.
+* The jacket is intended to fill the window width.
 * Top-of-page content like billboards that need to fill the width can easily be placed here and will not be constrained or respond to responsive classes.
 
 ## Binder
