@@ -12,7 +12,6 @@
 * The `#binder` is intended to constrain content to, by default, 990px wide. And additionally, for fixed widths, to constrain content at each descending breakpoint.
 
 ## Main
-* Main serves the needs of accessibility and contains a page's `main` content.
+* Main contains a page's `main` content, determines positioning in relation to the spinal column, and serves accessibility needs.
 * Along with the `#binder`, responsive flexing and folding depends upon the `main` element.
-
 
