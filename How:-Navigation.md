@@ -19,4 +19,5 @@ To alter the text used for the "Overview" page, provide an alternate title.
     </li>
 
 ## Special Cases
-Add `.homeless` to `#spine` in cases when there is no home link.
+#### Home Links
+Having a home link is expected, standard practice. The Spine framework styles the first nav link by Add `.homeless` to `#spine` in cases when there is no home link.
