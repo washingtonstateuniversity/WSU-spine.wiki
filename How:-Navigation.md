@@ -20,4 +20,4 @@ To alter the text used for the "Overview" page, provide an alternate title.
 
 ## Special Cases
 #### Prevent the Home Link
-Having a home link is expected, standard practice. Accordingly, the Spine framework styles the first nav link by default. In special cases (such as a home page), add `.homeless` to `#spine-sitenav` to prevent the insertion of the home link icon.
+Having a home link is expected, standard practice. Accordingly, the Spine framework styles the first nav link by default. In special cases (such as a home page), add `.homeless` to `.spine-sitenav` to prevent the insertion of the home link icon.
