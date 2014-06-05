@@ -8,9 +8,15 @@
 
 ## Binder
 * Classes related to sizing and grid behavior are attached here.
-* The Spine framework, in addition to the media queries that control the majority of responsive behavior, automatically appends size classes to the binder to allow for alternate styling and displaying at different window widths. Unlike the media queries, these classes are device-width agnostic. Size classes appended to `#jacket` are:
+* The Spine  framework, in addition to the media queries that control the majority of responsive behavior, automatically appends size classes to the binder to allow for alternate styling and displaying at different window widths. Unlike the media queries, these classes are device-width agnostic. Size classes appended to `#jacket` are:
 
-	`size-small (<396) size-gt-small (>396) size-lt-smallish size-lt-medium (<792) size-gt-medium (>792) size-lt-large size-lt-xlarge`
+	`size-small (<396)
+         size-gt-small (>396)
+         size-pt-smallish
+         size-lt-medium (<792)
+         size-gt-medium (>792)
+         size-pt-large
+         size-lt-xlarge`
 
 See the "sizing" function in [ui.spine.framework.js](https://github.com/washingtonstateuniversity/WSU-spine/blob/master/scripts/ui.spine.framework.js).
 * The `#binder` is intended to constrain content to, by default, 990px wide. And additionally, for fixed widths, to constrain content at each descending breakpoint.
