@@ -1,6 +1,7 @@
 Be default, each Spine tool section is hidden and generated on page load behind the scenes. T
 
 ###Search
+By default, the search tool uses a custom implementation of jQuery UI's autocomplete to provide search result shortcuts from the [WSU A-Z Index](http://index.wsu.edu) on the second key press. On submit, search routes to search.wsu.edu with tabs for local, wsu.edu, and staff and faculty results. To use an alternate source for shortcuts... To use an alternate search provider... Additionaly, the search tool can be wholly overridden (see below). 
 
 ###Contact
 
