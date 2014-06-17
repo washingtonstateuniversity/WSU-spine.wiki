@@ -9,10 +9,8 @@ When using layouts, child columns should be numbered "column one", "column two",
 	<div class="row thirds">
 		<div class="column one"></div>
 		<div class="column two"></div>
-                <div class="column three"></div>
+		<div class="column three"></div>
 	</div>
-
-Each class is targeted at a `.row` class and its child `.column` elements. This way, rows and columns can be applied to any set of parent and child elements, whether you want to use a `<section>` or `<ul> for a row and a `<div>` or `<li>` for each column.
 
     <section class="row halves"></section>
 
@@ -24,3 +22,7 @@ Each class is targeted at a `.row` class and its child `.column` elements. This 
 	.at-medium-third-width { width: 100% !important; }
 	.at-medium-clear { clear: both !important; }
 	.at-medium-float-none { float: none !important; }
+
+## Notes
+
+Each class is targeted at a `.row` class and its child `.column` elements. This way, rows and columns can be applied to any set of parent and child elements, whether you want to use a `<section>` or `<ul>` for a row and a `<div>` or `<li>` for each column.
