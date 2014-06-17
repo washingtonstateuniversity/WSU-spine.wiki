@@ -25,12 +25,14 @@ When using layouts, child columns should be numbered "column one", "column two",
 
 ## Grid
 
-	.at-medium-max-width { max-width: 100% !important; }
-	.at-medium-full-width { width: 100% !important; }
-	.at-medium-half-width { width: 100% !important; }
-	.at-medium-third-width { width: 100% !important; }
-	.at-medium-clear { clear: both !important; }
-	.at-medium-float-none { float: none !important; }
+* .at-medium-max-width { max-width: 100% !important; }
+* .at-medium-full-width { width: 100% !important; }
+* .at-medium-half-width { width: 100% !important; }
+* .at-medium-third-width { width: 100% !important; }
+* .at-medium-clear { clear: both !important; }
+* .at-medium-float-none { float: none !important; }
+
+These classes can be applied on a `.column` by `.column` basis or applied to a `.row` which will apply the rule to all child columns.
 
 ## Notes
 
