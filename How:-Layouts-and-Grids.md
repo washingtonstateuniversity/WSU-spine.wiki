@@ -2,7 +2,16 @@ The Spine framework includes both **layouts** with built-in logic for each break
 
 ## Layouts
 
-Preset layouts include: single (12 units), halves (6-6), thirds (4-4-4), quarters (3-3-3-3), side-left (8-4), side-right (4-8), margin-left (9-3), margin-right (3-9), triptych (3-6-3).
+Preset layouts include:
+* single (12 units)
+* halves (6-6)
+* thirds (4-4-4)
+* quarters (3-3-3-3)
+* side-left (8-4)
+* side-right (4-8)
+* margin-left (9-3)
+* margin-right (3-9)
+* triptych (3-6-3)
 
 When using layouts, child columns should be numbered "column one", "column two", etc.
 
