@@ -32,7 +32,7 @@ When using layouts, child columns should be numbered "column one", "column two",
 * .at-medium-clear { clear: both !important; }
 * .at-medium-float-none { float: none !important; }
 
-These classes can be applied on a `.column` by `.column` basis or applied to a `.row` which will apply the rule to all child columns.
+These classes are available at large, medium, and small views and can be applied on a `.column` by `.column` basis or applied to a `.row` which will apply the rule to all child columns.
 
 ## Notes
 
