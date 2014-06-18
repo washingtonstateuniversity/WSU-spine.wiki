@@ -39,13 +39,13 @@ The spine contains the following sections.
 * .spine-header
     * #wsu-signature
 * .spine-actions
-    ** .spine-search
-    ** .spine-contact
-    ** .spine-share
-    ** .spine-print
+    * .spine-search
+    * .spine-contact
+    * .spine-share
+    * .spine-print
 * .spine-navigation
-** .spine-sitenav
-** .spine-offsitenav
+    * .spine-sitenav
+    * .spine-offsitenav
 * .spine-footer
-** .spine-social-channels
-** .spine-global-links
+    * .spine-social-channels
+    * .spine-global-links
