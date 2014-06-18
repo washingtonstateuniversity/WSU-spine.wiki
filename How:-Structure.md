@@ -23,7 +23,7 @@ When necessary, x-large sizes are available. The max-width can be enlarged in in
 ```
 
 ### CSS Targetable Sizes
-The Spine  framework, in addition to the media queries that control responsive behavior, automatically appends sizes to the `#binder` to obviate the need to write media queries. These classes are entirely device-width agnostic. Size classes appended to `#jacket` are: .size-small ( < 396 ), .size-gt-small ( > 396 ), .size-lt-smallish, .size-lt-medium ( < 792 ), .size-gt-medium ( > 792 ), .size-lt-large ( < 990 ), .size-gt-large ( > 1188 ), .size-lt-xlarge ( < 1188 ), .size-gt-xlarge ( > 1188 )
+The Spine  framework automatically appends sizes to the `#binder` to obviate the need to write media queries. These classes, unlike the media queries, are entirely device-width agnostic. Size classes appended to `#jacket` are: .size-small ( < 396 ), .size-gt-small ( > 396 ), .size-lt-smallish, .size-lt-medium ( < 792 ), .size-gt-medium ( > 792 ), .size-lt-large ( < 990 ), .size-gt-large ( > 1188 ), .size-lt-xlarge ( < 1188 ), .size-gt-xlarge ( > 1188 )
 
 ```html
 <div id="jacket" class="size-large size-lt-xlarge size-gt-small size-gt-smallish size-gt-medium">
