@@ -27,8 +27,8 @@ When using layouts, child columns should be numbered "column one", "column two",
 
 * .at-medium-max-width { max-width: 100% !important; }
 * .at-medium-full-width { width: 100% !important; }
-* .at-medium-half-width { width: 100% !important; }
-* .at-medium-third-width { width: 100% !important; }
+* .at-medium-half-width { width: 50% !important; }
+* .at-medium-third-width { width: 33.3334% !important; }
 * .at-medium-clear { clear: both !important; }
 * .at-medium-float-none { float: none !important; }
 
