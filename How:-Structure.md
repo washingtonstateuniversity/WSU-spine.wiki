@@ -9,8 +9,14 @@
 ## Binder
 * Classes related to sizing and grid behavior are attached here.
 
-### Media Queries
-The binder is set by default to constrain content at 990px. When necessary, by adding a class to `#binder` the max-width can be enlarged:
+### Sizes
+The binder is set by default to constrain content at 990px.
+
+* large ( >990px )
+* medium ( 792px> | <990px )
+* small ( <792px )
+
+When necessary, x-large sizes are available. The max-width can be enlarged using classes on `#binder`:
 
 * .max-1188
 * .max-1386
