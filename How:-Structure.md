@@ -37,12 +37,12 @@ Structurally the `#spine` follows `main` even though in presentation the spine p
 
 The spine contains the following sections.
 * .spine-header
-** #wsu-signature
+    * #wsu-signature
 * .spine-actions
-** .spine-search
-** .spine-contact
-** .spine-share
-** .spine-print
+    ** .spine-search
+    ** .spine-contact
+    ** .spine-share
+    ** .spine-print
 * .spine-navigation
 ** .spine-sitenav
 ** .spine-offsitenav
