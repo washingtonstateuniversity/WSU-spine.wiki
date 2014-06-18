@@ -10,13 +10,15 @@
 * Classes related to sizing and grid behavior are attached here.
 * The Spine  framework, in addition to the media queries that control the majority of responsive behavior, automatically appends size classes to the binder to allow for alternate styling and displaying at different window widths. Unlike the media queries, these classes are device-width agnostic. Size classes appended to `#jacket` are:
 
-	`size-small (<396)
-         size-gt-small (>396)
-         size-pt-smallish
-         size-lt-medium (<792)
-         size-gt-medium (>792)
-         size-pt-large
-         size-lt-xlarge`
+* .size-small ( <396 )
+* .size-gt-small ( >396 )
+* .size-lt-smallish
+* .size-lt-medium ( <792 )
+* .size-gt-medium ( >792 )
+* .size-lt-large ( <990 )
+* .size-gt-large ( >990 )
+* .size-lt-xlarge ( >1188 )
+* .size-gt-xlarge ( >1188 )
 
 See the "sizing" function in [ui.spine.framework.js](https://github.com/washingtonstateuniversity/WSU-spine/blob/master/scripts/ui.spine.framework.js).
 * The `#binder` is intended to constrain content to, by default, 990px wide. And additionally, for fixed widths, to constrain content at each descending breakpoint.
@@ -24,3 +26,11 @@ See the "sizing" function in [ui.spine.framework.js](https://github.com/washingt
 ## Main
 * Main contains a page's `main` content, determines positioning in relation to the spinal column, and serves accessibility needs.
 * Along with the `#binder`, responsive flexing and folding depends upon the `main` element.
+
+### Main Header (Optional)
+
+
+### Main Footer
+
+## Spine
+Structurally the `#spine` follows `main` even though in presentation the spine precedes the main content. The decreases the chances of page content overlapping the spine and follows the best practice of leading with page-specific content.
