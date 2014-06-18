@@ -8,7 +8,7 @@
 
 ## Binder
 * Classes related to sizing and grid behavior are attached here.
-* The Spine  framework, in addition to the media queries that control the majority of responsive behavior, automatically appends size classes to the binder to allow for alternate styling and displaying at different window widths. Unlike the media queries, these classes are device-width agnostic. Size classes appended to `#jacket` are:
+* The Spine  framework, in addition to the media queries that control the majority of responsive behavior, automatically appends size classes to the binder to allow for alternate presentations at different window widths. Unlike the media queries, these classes are entirely device-width agnostic. Size classes appended to `#jacket` are:
 
 * .size-small ( <396 )
 * .size-gt-small ( >396 )
