@@ -34,3 +34,18 @@ See the "sizing" function in [ui.spine.framework.js](https://github.com/washingt
 
 ## Spine
 Structurally the `#spine` follows `main` even though in presentation the spine precedes the main content. The decreases the chances of page content overlapping the spine and follows the best practice of leading with page-specific content.
+
+The spine contains the following sections.
+* .spine-header
+** #wsu-signature
+* .spine-actions
+** .spine-search
+** .spine-contact
+** .spine-share
+** .spine-print
+* .spine-navigation
+** .spine-sitenav
+** .spine-offsitenav
+* .spine-footer
+** .spine-social-channels
+** .spine-global-links
