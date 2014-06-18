@@ -10,7 +10,7 @@
 * Classes related to sizing and grid behavior are attached here.
 
 ### Sizes
-The binder is set by default to constrain content at 990px.
+The binder is set by default to constrain content at 990px and respond to smaller widths as follows.
 
 * large ( >990px )
 * medium ( 792px> | <990px )
