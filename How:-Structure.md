@@ -29,7 +29,7 @@ The Spine  framework, in addition to the media queries that control responsive b
 <div id="jacket" class="size-large size-lt-xlarge size-gt-small size-gt-smallish size-gt-medium">
 ```
 
-This makes targeting various device sizes easily:
+This eases targeting various device sizes:
 
 ```css
 .size-lt-large main .column { padding: 2em; } 
