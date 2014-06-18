@@ -11,7 +11,7 @@ An "Overview" menu link is optional and the "Overview" text can be altered. To u
 To alter the text used for the "Overview" page, provide an alternate title.
 
     <li>
-        <a href="http://...." title="Name of this section">Sectional Page</a>
+        <a href="http://example.com" title="Name of this section">Sectional Page</a>
         <ul>
             <li>Subpage</li>
             <li>Subpage</li>
