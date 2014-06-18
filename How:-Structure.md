@@ -1,5 +1,5 @@
 ## Body
-* Like `html`, the Spine framework leaves the body tag alone for overriding, manipulation and tagging by end user CMS's and plugins.
+* Like `html`, the Spine framework leaves the body tag alone for overriding, manipulation and tagging by CMS's and plugins.
 
 ## Jacket
 * Classes for inheritable styling are attached here.
