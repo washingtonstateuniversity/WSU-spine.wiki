@@ -13,7 +13,7 @@
 The binder is set by default to constrain content at 990px and respond to smaller widths as follows.
 
 * large ( >990px )
-* medium ( 792px> | <990px )
+* medium ( 792px< | <990px )
 * small ( <792px )
 
 When necessary, x-large sizes are available. The max-width can be enlarged using classes on `#binder`: .max-1188 , .max-1386, .max-1584, .max-1782, .max-1980
