@@ -23,17 +23,11 @@ When necessary, x-large sizes are available. The max-width can be enlarged in in
 ```
 
 ### CSS Targetable Sizes
-The Spine  framework, in addition to the media queries that control the majority of responsive behavior, automatically appends size classes to the binder to allow for alternate presentations at different window widths. Unlike the media queries, these classes are entirely device-width agnostic. Size classes appended to `#jacket` are:
+The Spine  framework, in addition to the media queries that control the majority of responsive behavior, automatically appends size classes to the binder to allow for alternate presentations at different window widths. Unlike the media queries, these classes are entirely device-width agnostic. Size classes appended to `#jacket` are: .size-small ( <396 ), .size-gt-small ( >396 ), .size-lt-smallish, .size-lt-medium ( <792 ), .size-gt-medium ( >792 ), .size-lt-large ( <990 ), .size-gt-large ( >990 ), .size-lt-xlarge ( >1188 ), .size-gt-xlarge ( >1188 )
 
-* .size-small ( <396 )
-* .size-gt-small ( >396 )
-* .size-lt-smallish
-* .size-lt-medium ( <792 )
-* .size-gt-medium ( >792 )
-* .size-lt-large ( <990 )
-* .size-gt-large ( >990 )
-* .size-lt-xlarge ( >1188 )
-* .size-gt-xlarge ( >1188 )
+```html
+<div id="jacket" class="size-large size-lt-xlarge size-gt-small size-gt-smallish size-gt-medium">
+```
 
 See the "sizing" function in [ui.spine.framework.js](https://github.com/washingtonstateuniversity/WSU-spine/blob/master/scripts/ui.spine.framework.js).
 * The `#binder` is intended to constrain content to, by default, 990px wide. And additionally, for fixed widths, to constrain content at each descending breakpoint.
