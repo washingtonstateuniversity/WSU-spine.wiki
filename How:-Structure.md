@@ -8,7 +8,18 @@
 
 ## Binder
 * Classes related to sizing and grid behavior are attached here.
-* The Spine  framework, in addition to the media queries that control the majority of responsive behavior, automatically appends size classes to the binder to allow for alternate presentations at different window widths. Unlike the media queries, these classes are entirely device-width agnostic. Size classes appended to `#jacket` are:
+
+### Media Queries
+The binder is set by default to constrain content at 990px. When necessary, by adding a class to `#binder` the max-width can be enlarged:
+
+* .max-1188
+* .max-1386
+* .max-1584
+* .max-1782
+* .max-1980
+
+### Dynamic, Javascript classes
+The Spine  framework, in addition to the media queries that control the majority of responsive behavior, automatically appends size classes to the binder to allow for alternate presentations at different window widths. Unlike the media queries, these classes are entirely device-width agnostic. Size classes appended to `#jacket` are:
 
 * .size-small ( <396 )
 * .size-gt-small ( >396 )
