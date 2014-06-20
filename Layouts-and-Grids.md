@@ -32,17 +32,35 @@ When using layouts, child columns should be numbered "column one", "column two",
 Classes for adding margins (via padding) to complement or parallel gutters are available in several combinations. Marginalization can use the default spacing of 2ems, wide/tall (4ems), or narrow (1em). Top, right, bottom, and left can also be targeted individually with each of the available widths. For example:
 
 ```css
+.marginalize .column,
+.marginalized {
+	padding: 2em; }
+```
+
+**Sides**
+
+```css
 .marginalize-sides.wide .column,
 .marginalized-sides.wide {
-	padding-left: $wide;
-	padding-right: $wide; }
+	padding-left: 4em;
+	padding-right: 4em; }
 .marginalize-right.wide .column,
 .marginalized-right.wide {
-	padding-right: $wide; }
-.marginalize-left.wide .column,
-.marginalized-left.wide {
-	padding-left: $wide; }
+	padding-right: 4em; }
 ```
+
+**And top and bottom:**
+
+```css
+.marginalize-ends.tall .column,
+.marginalized-ends.tall {
+	padding-top: 4em;
+	padding-bottom: 4em; }
+.marginalize-top.tall .column,
+.marginalized-top.tall {
+	padding-top: 4ems; }
+```
+
 
 As usual, classes can be applied on a row or column by column basis. View all [marginalization classes](https://github.com/washingtonstateuniversity/WSU-spine/blob/master/styles/sass/skeleton/_marginalize.scss).
 
