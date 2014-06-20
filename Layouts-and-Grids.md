@@ -81,6 +81,32 @@ As usual, classes can be applied on a row or column by column basis. View all [m
 
 ## Grid
 
+Twelfths include both a humane and programmatic class for automatic numbering: twelfths-1, twelfths-2, etc.
+
+```css
+.one-twelfths, .twelfths-1 {
+  width: 66px; }
+.one-twelfths-max, .twelfths-1-max {
+  max-width: 66px; }
+.one-twelfths-tall, .twelfths-1-tall {
+  height: 66px; }
+.two-twelfths, .twelfths-2 {
+  width: 132px; }
+```
+
+When using a fluid grid, twelfths are set in percents.
+
+```css
+.fluid .one-twelfths, .fluid .twelfths-1 {
+  width: 8.33333%; }
+.fluid .two-twelfths, .fluid .twelfths-2 {
+  width: 16.66667%; }
+.fluid .three-twelfths, .fluid .twelfths-3 {
+  width: 25.0%; }
+.fluid .four-twelfths, .fluid .twelfths-4 {
+  width: 33.33333%; }
+```
+
 ```css
 .at-medium-max-width { max-width: 100% !important; }
 .at-medium-full-width { width: 100% !important; }
