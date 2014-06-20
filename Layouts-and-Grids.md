@@ -27,11 +27,25 @@ When using layouts, child columns should be numbered "column one", "column two",
 
 #### Gutters
 
-Gutters are the horizontal spacing between columns. Because gutters in the middle of a layout are additive, whereas those on the sides are not, inner gutters have to be a fraction of the outer. Columns within halves, thirds, and quarters each require separate style rules. This happens automatically with each of our default layout by adding `.gutter` to the `.row`.
+Gutters are the horizontal spacing between columns. Because gutters in the middle of a layout are additive, whereas those on the sides are not, inner gutters have to be a fraction of the outer. Columns within halves, thirds, and quarters each require separate style rules. This happens automatically with each of our default layout by adding `.gutter` to the `.row`. Guttering can only be applied to a `.row`. Gutters can be 2em, wide (4em), or narrow (1em). [CSS rules.](https://github.com/washingtonstateuniversity/WSU-spine/blob/master/styles/skeleton.css#L521)
+
+```css
+.gutter .column.wide {
+  padding-left: 2em;
+  padding-right: 2em; }
+
+.gutter .column.wide:first-of-type {
+  padding-left: 4em;
+  padding-right: 2em; }
+
+.gutter .column.wide:last-of-type {
+  padding-left: 2em;
+  padding-right: 4em; }
+```
 
 #### Margins
 
-Classes for adding margins (via padding) to complement or parallel gutters are available in several combinations. Marginalization can use the default spacing of 2ems, wide/tall (4ems), or narrow (1em). Top, right, bottom, and left can also be targeted individually with each of the available widths.
+Classes for adding margins (via padding) to complement or parallel gutters are available in several combinations. Marginalization can use the default spacing of 2ems, wide/tall (4ems), or narrow/short (1em). Top, right, bottom, and left can also be targeted individually with each of the available widths.
 
 ```css
 .marginalize .column,
