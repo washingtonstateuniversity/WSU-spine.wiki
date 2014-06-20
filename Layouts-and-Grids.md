@@ -30,17 +30,17 @@ When using layouts, child columns should be numbered "column one", "column two",
 Gutters are the horizontal spacing between columns. Because gutters in the middle of a layout are additive, whereas those on the sides are not, inner gutters have to be a fraction of the outer. Columns within halves, thirds, and quarters each require separate style rules. This happens automatically with each of our default layout by adding `.gutter` to the `.row`. Guttering can only be applied to a `.row`. Gutters can be 2em, wide (4em), or narrow (1em). [CSS rules.](https://github.com/washingtonstateuniversity/WSU-spine/blob/master/styles/sass/skeleton/_gutter.scss)
 
 ```css
-.gutter .column.wide {
-  padding-left: 2em;
-  padding-right: 2em; }
+.gutter .column {
+  padding-left: 1em;
+  padding-right: 1em; }
 
-.gutter .column.wide:first-of-type {
-  padding-left: 4em;
-  padding-right: 2em; }
-
-.gutter .column.wide:last-of-type {
+.gutter .column:first-of-type {
   padding-left: 2em;
-  padding-right: 4em; }
+  padding-right: 1em; }
+
+.gutter .column:last-of-type {
+  padding-left: 1em;
+  padding-right: 2em; }
 ```
 
 #### Margins
