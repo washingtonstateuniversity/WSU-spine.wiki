@@ -94,7 +94,7 @@ Twelfths include both a humane and programmatic class for automatic numbering: t
   width: 132px; }
 ```
 
-When using a fluid grid, twelfths are set in percents.
+When using a fluid grid, twelfths are set in percents and are only available for widths.
 
 ```css
 .fluid .one-twelfths, .fluid .twelfths-1 {
@@ -106,6 +106,8 @@ When using a fluid grid, twelfths are set in percents.
 .fluid .four-twelfths, .fluid .twelfths-4 {
   width: 33.33333%; }
 ```
+
+Manual control of the grid for responsive behavior at each size is as follows:
 
 ```css
 .at-medium-max-width { max-width: 100% !important; }
