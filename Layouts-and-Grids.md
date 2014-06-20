@@ -66,12 +66,14 @@ As usual, classes can be applied on a row or column by column basis. View all [m
 
 ## Grid
 
-* .at-medium-max-width { max-width: 100% !important; }
-* .at-medium-full-width { width: 100% !important; }
-* .at-medium-half-width { width: 50% !important; }
-* .at-medium-third-width { width: 33.3334% !important; }
-* .at-medium-clear { clear: both !important; }
-* .at-medium-float-none { float: none !important; }
+```css
+.at-medium-max-width { max-width: 100% !important; }
+.at-medium-full-width { width: 100% !important; }
+.at-medium-half-width { width: 50% !important; }
+.at-medium-third-width { width: 33.3334% !important; }
+.at-medium-clear { clear: both !important; }
+.at-medium-float-none { float: none !important; }
+```
 
 These classes are available at large, medium, and small views and can be applied on a `.column` by `.column` basis or applied to a `.row` which will apply the rule to all child columns.
 
