@@ -1,4 +1,4 @@
-The Spine framework includes both **layouts** with built-in logic for each breakpoint as well as a columnar **grid** that can be used to build custom layouts with manually controlled behavior at each break. For example, using the `.row.quarters` layout, the framework guesses that in a small view the desired behavior is that each quarter occupy a full width and so `float:none` and `width:100%` are applied in the _small view_ media query. In contrast, using the manual grid, `.column.three-twelfths` will also provide a quarter width column, but clearing, floats, and widths for each breakpoint require manual control with a set of built in classes.
+The Spine framework includes both **layouts** with built-in logic for each breakpoint as well as a columnar **grid** that can be used to build custom layouts with manually controlled behavior at each break. For example, using the `.row.quarters` layout, the framework guesses that in a small view the desired behavior is that each quarter occupy a full width and so `float:none` and `width:100%` are applied in the _small view_ media query. In contrast, using the manual grid, `.column.three-twelfths` will also provide a quarter width column, but clearing, floats, and widths for each breakpoint require manual control with a set of [built in classes](https://github.com/washingtonstateuniversity/WSU-spine/wiki/Layouts-and-Grids#grid).
 
 ## Layouts
 
@@ -22,6 +22,29 @@ When using layouts, child columns should be numbered "column one", "column two",
 	</div>
 
     <section class="row halves"></section>
+
+### Spacing
+
+#### Gutters
+
+#### Margins
+
+Classes for adding margins (via padding) to complement or parallel gutters are available in several combinations. Marginalization can use the default spacing of 2ems, wide/tall (4ems), or narrow (1em). Top, right, bottom, and left can also be targeted individually with each of the available widths. For example:
+
+```css
+.marginalize-sides.wide .column,
+.marginalized-sides.wide {
+	padding-left: $wide;
+	padding-right: $wide; }
+.marginalize-right.wide .column,
+.marginalized-right.wide {
+	padding-right: $wide; }
+.marginalize-left.wide .column,
+.marginalized-left.wide {
+	padding-left: $wide; }
+```
+
+As usual, classes can be applied on a row or column by column basis. View all [marginalization classes](https://github.com/washingtonstateuniversity/WSU-spine/blob/master/styles/sass/skeleton/_marginalize.scss).
 
 ## Grid
 
