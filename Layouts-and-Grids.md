@@ -15,13 +15,13 @@ Preset layouts include:
 
 When using layouts, child columns should be numbered "column one", "column two", etc.
 
-	<div class="row thirds">
-		<div class="column one"></div>
-		<div class="column two"></div>
-		<div class="column three"></div>
-	</div>
-
-    <section class="row halves"></section>
+```html
+<div class="row thirds">
+	<div class="column one"></div>
+	<div class="column two"></div>
+	<div class="column three"></div>
+</div>
+```
 
 ### Spacing
 
@@ -60,7 +60,6 @@ Classes for adding margins (via padding) to complement or parallel gutters are a
 .marginalized-top.tall {
 	padding-top: 4ems; }
 ```
-
 
 As usual, classes can be applied on a row or column by column basis. View all [marginalization classes](https://github.com/washingtonstateuniversity/WSU-spine/blob/master/styles/sass/skeleton/_marginalize.scss).
 
