@@ -81,7 +81,7 @@ As usual, classes can be applied on a row or column by column basis. View all [m
 
 ## Grid
 
-Twelfths include both a humane and programmatic class for automatic numbering: twelfths-1, twelfths-2, etc.
+Twelfths include both a humane and programmatic class for automatic numbering: twelfths-1, twelfths-2, etc. For x-large sizes and the cropped spine, there's no harm in having more than twelve twelfths in a row.
 
 ```css
 .one-twelfths, .twelfths-1 {
