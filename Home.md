@@ -1,1 +1,0 @@
-Welcome to the <b>WSU Spine framework</b>.
