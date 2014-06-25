@@ -4,30 +4,25 @@ The Spine framework includes both **layouts** with built-in logic for each break
 
 Preset layouts include:
 <table width="100%">
-<tbody width="100%">
 <tr>
-	<th>.row.single</th>
+	<th width="100%">.row.single</th>
 </tr>
 <tr>
 	<td width="100%" bgcolor="gray">12</td>
 </tr>
-</tbody>
 </table>
 
 <table width="100%">
-<tbody width="100%">
 <tr>
-	<th colspan="2">.row.halves</th>
+	<th width="100%" colspan="2">.row.halves</th>
 </tr>
 <tr>
 	<td width="50%" bgcolor="gray">6</td>
 	<td width="50%" bgcolor="gray">6</td>
 </tr>
-</tbody>
 </table>
 
 <table width="100%">
-<tbody width="100%">
 <tr>
 	<th colspan="3">.row.thirds</th>
 </tr>
@@ -36,11 +31,9 @@ Preset layouts include:
 	<td width="34%" bgcolor="gray">4</td>
 	<td width="33%" bgcolor="gray">4</td>
 </tr>
-</tbody>
 </table>
 
 <table width="100%">
-<tbody width="100%">
 <tr>
 	<th colspan="4">.row.quarters</th>
 </tr>
@@ -50,11 +43,9 @@ Preset layouts include:
 	<td width="25%" bgcolor="gray">3</td>
 	<td width="25%" bgcolor="gray">3</td>
 </tr>
-</tbody>
 </table>
 
 <table width="100%">
-<tbody width="100%">
 <tr>
 	<th colspan="2">.row.sidebar-left</th>
 </tr>
@@ -62,11 +53,9 @@ Preset layouts include:
 	<td width="34%" bgcolor="gray">4</td>
 	<td width="66%" bgcolor="gray">8</td>
 </tr>
-</tbody>
 </table>
 
 <table width="100%">
-<tbody width="100%">
 <tr>
 	<th colspan="2">.row.sidebar-right</th>
 </tr>
@@ -74,11 +63,9 @@ Preset layouts include:
 	<td width="66%" bgcolor="gray">8</td>
 	<td width="34%" bgcolor="gray">4</td>
 </tr>
-</tbody>
 </table>
 
 <table width="100%">
-<tbody width="100%">
 <tr>
 	<th colspan="2">.row.margin-left</th>
 </tr>
@@ -86,11 +73,9 @@ Preset layouts include:
 	<td width="34%" bgcolor="gray">3</td>
 	<td width="66%" bgcolor="gray">9</td>
 </tr>
-</tbody>
 </table>
 
 <table width="100%">
-<tbody width="100%">
 <tr>
 	<th colspan="2">.row.margin-right</th>
 </tr>
@@ -98,11 +83,9 @@ Preset layouts include:
 	<td width="66%" bgcolor="gray">9</td>
 	<td width="34%" bgcolor="gray">3</td>
 </tr>
-</tbody>
 </table>
 
 <table width="100%">
-<tbody width="100%">
 <tr>
 	<th colspan="3">.row.triptych</th>
 </tr>
@@ -111,9 +94,7 @@ Preset layouts include:
 	<td width="50%" bgcolor="gray">6</td>
 	<td width="25%" bgcolor="gray">3</td>
 </tr>
-</tbody>
 </table>
-
 
 When using layouts, child columns should be numbered "column one", "column two", etc.
 
