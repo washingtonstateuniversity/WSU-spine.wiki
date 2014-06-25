@@ -3,14 +3,15 @@ The Spine framework includes both **layouts** with built-in logic for each break
 ## Layouts
 
 Preset layouts include:
-
-<dl>
-	<dt style="width: 100%;">Quarters</dt>
-	<dd width="25%" bgcolor="gray">3</dd>
-	<dd width="25%" bgcolor="gray">3</dd>
-	<dd width="25%" bgcolor="gray">3</dd>
-	<dd width="25%" bgcolor="gray">3</dd>
-</dl>
+<table>
+<tr><th style="width: 100%;">Quarters<th></tr>
+<tr>
+	<td width="25%" bgcolor="gray">3</td>
+	<td width="25%" bgcolor="gray">3</td>
+	<td width="25%" bgcolor="gray">3</td>
+	<td width="25%" bgcolor="gray">3</td>
+</tr>
+</table>
 
 * single (12 units)
 * halves (6-6)
