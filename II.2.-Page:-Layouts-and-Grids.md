@@ -5,7 +5,7 @@ The Spine framework includes both **layouts** with built-in logic for each break
 Preset layouts include:
 <table width="640px">
 <tr>
-	<th width="640px" colspan="4">twelve columns</th>
+	<th width="640px" colspan="12">twelve columns</th>
 </tr>
 <tr>
 	<td width="8%">1</td>
