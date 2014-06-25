@@ -26,8 +26,6 @@ Preset layouts include:
 <table width="100%">
 <tr>
 	<th colspan="3">Thirds<th>
-	<th></th>
-	<th></th>
 </tr>
 <tr>
 	<td width="33%" bgcolor="gray">4</td>
@@ -39,15 +37,34 @@ Preset layouts include:
 <table width="100%">
 <tr>
 	<th colspan="4">Quarters<th>
-	<th></th>
-	<th></th>
-	<th></th>
 </tr>
 <tr>
 	<td width="25%" bgcolor="gray">3</td>
 	<td width="25%" bgcolor="gray">3</td>
 	<td width="25%" bgcolor="gray">3</td>
 	<td width="25%" bgcolor="gray">3</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+	<th colspan="2">Sidebar-Left<th>
+	<th></th>
+</tr>
+<tr>
+	<td width="34%" bgcolor="gray">3</td>
+	<td width="66%" bgcolor="gray">9</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+	<th colspan="2">Sidebar-Right<th>
+	<th></th>
+</tr>
+<tr>
+	<td width="66%" bgcolor="gray">9</td>
+	<td width="34%" bgcolor="gray">3</td>
 </tr>
 </table>
 
