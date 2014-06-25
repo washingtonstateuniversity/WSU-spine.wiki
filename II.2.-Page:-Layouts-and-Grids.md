@@ -5,10 +5,30 @@ The Spine framework includes both **layouts** with built-in logic for each break
 Preset layouts include:
 <table width="640px">
 <tr>
+	<th width="640px" colspan="4">twelve columns</th>
+</tr>
+<tr>
+	<td width="8%">1</td>
+	<td width="8%">1</td>
+	<td width="9%">1</td>
+	<td width="8%">1</td>
+	<td width="8%">1</td>
+	<td width="9%">1</td>
+	<td width="8%">1</td>
+	<td width="8%">1</td>
+	<td width="9%">1</td>
+	<td width="8%">1</td>
+	<td width="8%">1</td>
+	<td width="9%">1</td>
+</tr>
+</table>
+
+<table width="640px">
+<tr>
 	<th width="640px">.row.single</th>
 </tr>
 <tr>
-	<td width="100%" bgcolor="gray">12 columns</td>
+	<td width="100%" bgcolor="gray">12</td>
 </tr>
 </table>
 
@@ -95,6 +115,7 @@ Preset layouts include:
 	<td width="25%" bgcolor="gray">3</td>
 </tr>
 </table>
+
 
 When using layouts, child columns should be numbered "column one", "column two", etc.
 
