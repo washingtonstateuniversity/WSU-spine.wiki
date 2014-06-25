@@ -3,7 +3,7 @@ The Spine framework includes both **layouts** with built-in logic for each break
 ## Layouts
 
 Preset layouts include:
-<table width="100%">
+<table width="640px">
 <tr>
 	<th width="100%">.row.single</th>
 </tr>
@@ -12,7 +12,7 @@ Preset layouts include:
 </tr>
 </table>
 
-<table width="100%">
+<table width="640px">
 <tr>
 	<th width="100%" colspan="2">.row.halves</th>
 </tr>
@@ -22,7 +22,7 @@ Preset layouts include:
 </tr>
 </table>
 
-<table width="100%">
+<table width="640px">
 <tr>
 	<th colspan="3">.row.thirds</th>
 </tr>
@@ -33,7 +33,7 @@ Preset layouts include:
 </tr>
 </table>
 
-<table width="100%">
+<table width="640px">
 <tr>
 	<th colspan="4">.row.quarters</th>
 </tr>
@@ -45,7 +45,7 @@ Preset layouts include:
 </tr>
 </table>
 
-<table width="100%">
+<table width="640px">
 <tr>
 	<th colspan="2">.row.sidebar-left</th>
 </tr>
@@ -55,7 +55,7 @@ Preset layouts include:
 </tr>
 </table>
 
-<table width="100%">
+<table width="640px">
 <tr>
 	<th colspan="2">.row.sidebar-right</th>
 </tr>
@@ -65,7 +65,7 @@ Preset layouts include:
 </tr>
 </table>
 
-<table width="100%">
+<table width="640px">
 <tr>
 	<th colspan="2">.row.margin-left</th>
 </tr>
@@ -75,7 +75,7 @@ Preset layouts include:
 </tr>
 </table>
 
-<table width="100%">
+<table width="640px">
 <tr>
 	<th colspan="2">.row.margin-right</th>
 </tr>
@@ -85,7 +85,7 @@ Preset layouts include:
 </tr>
 </table>
 
-<table width="100%">
+<table width="640px">
 <tr>
 	<th colspan="3">.row.triptych</th>
 </tr>
