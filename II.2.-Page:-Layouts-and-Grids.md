@@ -79,7 +79,7 @@ Classes for adding margins (via padding) to complement or parallel gutters are a
 
 As usual, classes can be applied on a row or column by column basis. View all [marginalization classes](https://github.com/washingtonstateuniversity/WSU-spine/blob/master/styles/sass/skeleton/_marginalize.scss).
 
-### Equalizing
+#### Equalizing
 Adding `.equalize` to a `.row` will equalize the height of each column by making them all the height of the tallest column. Equalizing is canceled in "small" device views when columns are stacked.
 
 ## Grid
