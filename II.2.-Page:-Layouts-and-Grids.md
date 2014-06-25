@@ -3,6 +3,15 @@ The Spine framework includes both **layouts** with built-in logic for each break
 ## Layouts
 
 Preset layouts include:
+
+<dl>
+	<dt style="width: 100%;">Quarters</dt>
+	<dd style="width: 25%; border: inset 1px gray solid">3</dd>
+	<dd style="width: 25%; border: inset 1px gray solid">3</dd>
+	<dd style="width: 25%; border: inset 1px gray solid">3</dd>
+	<dd style="width: 25%; border: inset 1px gray solid">3</dd>
+</dl>
+
 * single (12 units)
 * halves (6-6)
 * thirds (4-4-4)
