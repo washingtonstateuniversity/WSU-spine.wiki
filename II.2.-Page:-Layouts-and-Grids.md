@@ -82,6 +82,14 @@ As usual, classes can be applied on a row or column by column basis. View all [m
 #### Equalizing
 Adding `.equalize` to a `.row` will equalize the height of each column by making them all the height of the tallest column. Equalizing is canceled in "small" device views when columns are stacked.
 
+```html
+<section class="row thirds equalize">
+	<div class="column one"></div>
+	<div class="column two"></div>
+	<div class="column three"></div>
+</section>
+```
+
 ## Grid
 
 Twelfths include both a humane and programmatic class for automatic numbering: twelfths-1, twelfths-2, etc. For x-large sizes and the cropped spine, there's no harm in having more than twelve twelfths in a row.
