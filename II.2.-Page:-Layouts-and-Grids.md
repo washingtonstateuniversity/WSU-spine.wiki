@@ -5,7 +5,7 @@ The Spine framework includes both **layouts** with built-in logic for each break
 Preset layouts include:
 <table width="100%">
 <tr>
-	<th>Single<th>
+	<th>.row.single<th>
 </tr>
 <tr>
 	<td width="100%" bgcolor="gray">12</td>
@@ -14,7 +14,7 @@ Preset layouts include:
 
 <table width="100%">
 <tr>
-	<th colspan="2">Halves<th>
+	<th colspan="1">.row.halves<th>
 	<th></th>
 </tr>
 <tr>
@@ -25,7 +25,7 @@ Preset layouts include:
 
 <table width="100%">
 <tr>
-	<th colspan="3">Thirds<th>
+	<th colspan="1">.row.thirds<th>
 </tr>
 <tr>
 	<td width="33%" bgcolor="gray">4</td>
@@ -36,7 +36,7 @@ Preset layouts include:
 
 <table width="100%">
 <tr>
-	<th colspan="4">Quarters<th>
+	<th colspan="1">.row.quarters<th>
 </tr>
 <tr>
 	<td width="25%" bgcolor="gray">3</td>
@@ -48,7 +48,29 @@ Preset layouts include:
 
 <table width="100%">
 <tr>
-	<th colspan="2">Sidebar-Left<th>
+	<th colspan="1">.row.sidebar-left<th>
+	<th></th>
+</tr>
+<tr>
+	<td width="34%" bgcolor="gray">4</td>
+	<td width="66%" bgcolor="gray">8</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+	<th colspan="1">.row.sidebar-right<th>
+	<th></th>
+</tr>
+<tr>
+	<td width="66%" bgcolor="gray">8</td>
+	<td width="34%" bgcolor="gray">4</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+	<th colspan="1">.row.margin-left<th>
 	<th></th>
 </tr>
 <tr>
@@ -59,7 +81,7 @@ Preset layouts include:
 
 <table width="100%">
 <tr>
-	<th colspan="2">Sidebar-Right<th>
+	<th colspan="1">.row.margin-right<th>
 	<th></th>
 </tr>
 <tr>
@@ -70,7 +92,7 @@ Preset layouts include:
 
 <table width="100%">
 <tr>
-	<th colspan="3">Triptych<th>
+	<th colspan="1">.row.triptych<th>
 </tr>
 <tr>
 	<td width="25%" bgcolor="gray">3</td>
@@ -78,17 +100,6 @@ Preset layouts include:
 	<td width="25%" bgcolor="gray">3</td>
 </tr>
 </table>
-
-
-* single (12 units)
-* halves (6-6)
-* thirds (4-4-4)
-* quarters (3-3-3-3)
-* side-left (8-4)
-* side-right (4-8)
-* margin-left (9-3)
-* margin-right (3-9)
-* triptych (3-6-3)
 
 When using layouts, child columns should be numbered "column one", "column two", etc.
 
