@@ -4,7 +4,31 @@ The Spine framework includes both **layouts** with built-in logic for each break
 
 Preset layouts include:
 <table width="100%">
-<tr><th colspan="4">Quarters<th></tr>
+<tr>
+	<th colspan="2">Halves<th>
+</tr>
+<tr>
+	<td width="50%" bgcolor="gray">6</td>
+	<td width="50%" bgcolor="gray">6</td>
+</tr>
+<tr>
+	<th colspan="2">Halves<th>
+</tr>
+<tr>
+	<td width="50%" bgcolor="gray">6</td>
+	<td width="50%" bgcolor="gray">6</td>
+</tr>
+<tr>
+	<th colspan="3">Thirds<th>
+</tr>
+<tr>
+	<td width="33%" bgcolor="gray">4</td>
+	<td width="34%" bgcolor="gray">4</td>
+	<td width="33%" bgcolor="gray">4</td>
+</tr>
+<tr>
+	<th colspan="4">Quarters<th>
+</tr>
 <tr>
 	<td width="25%" bgcolor="gray">3</td>
 	<td width="25%" bgcolor="gray">3</td>
@@ -12,6 +36,8 @@ Preset layouts include:
 	<td width="25%" bgcolor="gray">3</td>
 </tr>
 </table>
+
+
 
 * single (12 units)
 * halves (6-6)
