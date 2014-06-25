@@ -8,7 +8,7 @@ Preset layouts include:
 	<th width="640px">.row.single</th>
 </tr>
 <tr>
-	<td width="100%" bgcolor="gray">12</td>
+	<td width="100%" bgcolor="gray">12 columns</td>
 </tr>
 </table>
 
@@ -70,8 +70,8 @@ Preset layouts include:
 	<th width="640px" colspan="2">.row.margin-left</th>
 </tr>
 <tr>
-	<td width="34%" bgcolor="gray">3</td>
-	<td width="66%" bgcolor="gray">9</td>
+	<td width="25%" bgcolor="gray">3</td>
+	<td width="75%" bgcolor="gray">9</td>
 </tr>
 </table>
 
@@ -80,8 +80,8 @@ Preset layouts include:
 	<th width="640px" colspan="2">.row.margin-right</th>
 </tr>
 <tr>
-	<td width="66%" bgcolor="gray">9</td>
-	<td width="34%" bgcolor="gray">3</td>
+	<td width="75%" bgcolor="gray">9</td>
+	<td width="25%" bgcolor="gray">3</td>
 </tr>
 </table>
 
@@ -95,7 +95,6 @@ Preset layouts include:
 	<td width="25%" bgcolor="gray">3</td>
 </tr>
 </table>
-
 
 When using layouts, child columns should be numbered "column one", "column two", etc.
 
