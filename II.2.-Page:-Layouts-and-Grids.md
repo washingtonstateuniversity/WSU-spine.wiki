@@ -47,7 +47,7 @@ Preset layouts include:
 
 <table width="640px">
 <tr>
-	<th width="640px" colspan="2">.row.sidebar-left</th>
+	<th width="640px" colspan="2">.row.side-left</th>
 </tr>
 <tr>
 	<td width="34%" bgcolor="gray">4</td>
@@ -57,7 +57,7 @@ Preset layouts include:
 
 <table width="640px">
 <tr>
-	<th width="640px" colspan="2">.row.sidebar-right</th>
+	<th width="640px" colspan="2">.row.side-right</th>
 </tr>
 <tr>
 	<td width="66%" bgcolor="gray">8</td>
