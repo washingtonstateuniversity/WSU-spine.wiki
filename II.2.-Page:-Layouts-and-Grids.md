@@ -3,8 +3,8 @@ The Spine framework includes both **layouts** with built-in logic for each break
 ## Layouts
 
 Preset layouts include:
-<table>
-<tr><th style="width: 100%;">Quarters<th></tr>
+<table width="100%">
+<tr><th colspan="4">Quarters<th></tr>
 <tr>
 	<td width="25%" bgcolor="gray">3</td>
 	<td width="25%" bgcolor="gray">3</td>
