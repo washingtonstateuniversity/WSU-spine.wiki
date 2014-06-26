@@ -10,7 +10,7 @@ An "Overview" menu link is optional and the "Overview" text can be altered. To u
     </li>
 ```
 
-To alter the text used for the "Overview" page, provide an alternate title.
+To alter the text used for the "Overview" page, provide an alternate `title` attribute.
 
 ```html
     <li>
