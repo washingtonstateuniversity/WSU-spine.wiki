@@ -53,3 +53,5 @@ In addition to these assets, the Spine requires some minimal markup.
 ```
 
 The `#jacket` is the outermost wrapper and fills the window width. The `#binder` is a container that serves to constrain the maximum width of content. Both are necessary for Spine positioning and responsive behavior.
+
+And now for [the spinal column](https://github.com/washingtonstateuniversity/WSU-spine/wiki/I.2-Spine:-Header)...
