@@ -25,8 +25,6 @@ Secondly, we need the Spine-specific javascript.
 <script src="//repo.wsu.edu/spine/1/spine.min.js"></script>
 ```
 
-Additional site-specific scripts can be added here.
-
 ### Markup
 
 In addition to these assets, the Spine requires some minimal markup.
