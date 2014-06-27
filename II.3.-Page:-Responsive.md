@@ -16,14 +16,14 @@ When necessary, x-large sizes are available. The max-width can be enlarged in in
 
 In an effort to be as flexible as possible, the Spine framework supports both fixed and fluid grid behavior, as well as a hybrid that is both/and.
 
-### Hybrid <sup>e.g. (https://repo.wsu.edu/spine/1/tests/grid_fluid.html)</sup>
-Hybrid behavior is the **default**. When `.hybrid` is assigned to #binder, each grid column is a fixed pixel width above 792px wide and a fluid percentage width below. This popular approach enables designs with set, predictable dimensions on the desktop and tablets while making the full width of small devices available. By default, _the base font size jumps up on small devices and with it, any units within `main` that are em-based._
+### Hybrid 
+When `.hybrid` is assigned to #binder, each grid column is a fixed pixel width above 792px wide and a fluid percentage width below. This popular approach enables designs with set, predictable dimensions on the desktop and tablets while making the full width of small devices available. By default, _the base font size jumps up on small devices and with it, any units within `main` that are em-based._ Hybrid behavior is the **default**. <sup>[e.g.](https://repo.wsu.edu/spine/1/tests/grid_fluid.html)</sup>
 
-### Fluid <sup>e.g. (https://repo.wsu.edu/spine/1/tests/grid_fluid.html)</sup>
-When `.fluid` is assigned to `#binder`, grid columns are always percentages and bend before breaking and stacking. Fluid `.row`s are set to `width: 100%` so that  fluid layouts always expand to the full width of the `#binder`. In conjunction with the max-widths available for the `#binder`, designs can be created to fluidly fill screens up to 1980px wide. By default, _the base font size jumps up on small devices and with it, any units within `main` that are em-based._
+### Fluid 
+When `.fluid` is assigned to `#binder`, grid columns are always percentages and bend before breaking and stacking. Fluid `.row`s are set to `width: 100%` so that  fluid layouts always expand to the full width of the `#binder`. In conjunction with the max-widths available for the `#binder`, designs can be created to fluidly fill screens up to 1980px wide. By default, _the base font size jumps up on small devices and with it, any units within `main` that are em-based._ <sup>[e.g.] (https://repo.wsu.edu/spine/1/tests/grid_fluid.html)</sup>
 
-### Fixed <sup>e.g. (https://repo.wsu.edu/spine/1/tests/grid_fixed.html)</sup>
-Fixed behavior is available for designs that require consistency in proportion and relative positioning at all device sizes. Grid columns are always pixel based. The base font size of `main` remains constant.
+### Fixed
+Fixed behavior is available for designs that require consistency in proportion and relative positioning at all device sizes. Grid columns are always pixel based. The base font size of `main` remains constant. <sup>[e.g.] (https://repo.wsu.edu/spine/1/tests/grid_fixed.html)</sup>
 
 
 ## Targetable Sizes
