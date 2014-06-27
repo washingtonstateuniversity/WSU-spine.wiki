@@ -10,7 +10,7 @@ The spine can be bled off page left by assigning `.bleed` to `#spine`. Bleed doe
 
 ## Opacity
 
-With care, each of the spine colors can be given a subtle transparency to great effect. For each color other than crimson, this effect can be achieved by adding a "velum" class to your chosen color: `.velum-05` (opacity: 95), `.velum-10` (opacity: 90),`.velum-15`(opacity: 85).
+With care, each of the spine colors can be given a subtle transparency to great effect. For each color other than crimson, this effect can be achieved by adding a "vellum" class to your chosen color: `.vellum-05` (opacity: 95), `.vellum-10` (opacity: 90),`.vellum-15`(opacity: 85).
 
 ### Crimson Transparency
 Using the opacity attribute to achieve transparency on a crimson spine will not end well. The resulting colors are very likely to turn pink or at least be washed out, both of which are unacceptable. Therefore, to achieve transparency with a crimson spine, a `background-image` will be necessary, at least until filters like `darken` and `multiply` become widely available via CSS. When adding a spine background image, remember to account for each of the views of the spine on smaller devices.
