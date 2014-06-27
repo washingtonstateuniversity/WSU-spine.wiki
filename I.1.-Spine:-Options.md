@@ -2,7 +2,7 @@
 
 Available spine colors are: .crimson, .gray, .gray-lightest, .gray-lightly, .gray-lighter, .gray-light, .gray-dark, .gray-darker, .gray-darkest. Colors correspond to the crimson and gray shades specified in our [brand standards](http://brand.wsu.dev/visual/colors/). Assign your preferred color class to `#spine`.
 
-Currently, spine coloring is handled by `#spine #glue:before`. As is the general rule, css targeted at the spine is a bad idea, and especially so with `#glue:before`. Rather than overriding, unawares of potential side-effects, please take the time to raise an issue here if you are running into a bug with styling the spinal column.
+Currently, spine coloring is handled by `#spine #glue:before`. As is the general rule, css targeted at the spine is a bad idea, and especially so with `#glue:before`. Rather than overriding, unawares of potential side-effects, please take the time to [raise an issue](https://github.com/washingtonstateuniversity/WSU-spine/issues?state=open) here if you are running into a bug with styling the spinal column.
 
 ## Bleed
 
