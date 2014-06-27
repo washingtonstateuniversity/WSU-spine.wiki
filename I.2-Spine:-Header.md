@@ -1,6 +1,6 @@
 ## Signature
 
-The spine leads with the standard, vertical WSU signature. The signature is replaced by the horizontal version when the spine collapses into a header spine for medium and small views. Custom versions of the 
+The spine leads with the standard, vertical WSU signature. The signature is replaced by the horizontal version when the spine collapses into a header spine for medium and small views. Custom versions of each campus signature are used automatically with some colors.
 
 ### Campus signatures
 
