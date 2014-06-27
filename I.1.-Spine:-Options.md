@@ -6,7 +6,7 @@ Currently, spine coloring is handled by `#spine #glue:before`. As is the general
 
 ## Bleed
 
-The spine can be bled off page left by assigning `.bleed` to `#spine`. Bleed does not apply to the cropped spine.
+The spine can be bled off page left by assigning `.bleed` to `#spine`. Bleed does not apply to the cropped spine. This may be considered the default state of the spinal column. Removing `.bleed` will return #spine to its 198px width.
 
 ## Opacity
 
@@ -16,3 +16,10 @@ With care, each of the spine colors can be given a subtle transparency to great 
 Using the opacity attribute to achieve transparency on a crimson spine will not end well. The resulting colors are very likely to turn pink or at least be washed out, both of which are unacceptable. Therefore, to achieve transparency with a crimson spine, a `background-image` will be necessary, at least until filters like `darken` and `multiply` become widely available via CSS. When adding a spine background image, remember to account for each of the views of the spine on smaller devices.
 
 ## Cropped and Spineless
+On site home pages only, the spinal column may be cropped. Adding `.cropped` to `#spine` will crop the spinal column at 198px height, just below the tools. Spine tools are still available and function identically to the full spine. The cropped spine is only "cropped" at large and x-large sizes since the spine is disclosed at smaller views.
+
+### Navigation
+Currently, you are on your own to provide an alternate navigational scheme with a cropped spine.
+
+### Looseleaf Footer
+Because the contents of the spine footer are still required on a homepage, we've made it easy to replicate the styling of the spine footer in a more horizontal layout by simply using the same markup and adding `.looseleaf` to `.spine-footer` in its new location on the page.
