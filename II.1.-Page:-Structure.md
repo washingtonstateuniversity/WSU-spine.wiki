@@ -17,7 +17,19 @@
 * Along with the `#binder`, responsive flexing and folding depends upon the `main` element.
 
 ### Main Header (Optional)
+In the new WSU web standards the historic #siteID header is no longer required. However, if a similar header approach is desired, the Spine framework has built-in basic styles for a similar header called the Main Header.
 
+```html
+<main>
+<header class="main-header">
+	<div class="header-group">
+		<sup class="sup-header"><a href="http://site.wsu.edu/">Sup Header</a></sup>
+		<sub class="sub-header"Sub Header</sub>
+	</div>
+</header>
+...
+</main>
+```
 
 ### Main Footer
 
