@@ -1,6 +1,3 @@
-## Colors
-Each of the ten color variations of the spine can be specified by assigning one of the following classes to `#spine`: .crimson, .gray, .gray-lightest, .gray-lightly, .gray-lighter, .gray-light, .gray-dark, .gray-darker, .gray-darkest.
-
 ## Signature
 
 The spine leads with the standard, vertical WSU signature. The signature is replaced by the horizontal version when the spine collapses into a header spine for medium and small views. Custom versions of the 
