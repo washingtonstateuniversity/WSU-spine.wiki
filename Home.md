@@ -1,6 +1,4 @@
 Welcome to the <b>WSU Spine framework</b>.
-
-The spine is a "skeleton" framework in order to keep global requirements to a minimum and to avoid code conflicts. The Spine has just a few dependencies.
  
 ### Styles
  
