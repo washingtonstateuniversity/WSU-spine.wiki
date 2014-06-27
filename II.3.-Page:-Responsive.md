@@ -1,9 +1,9 @@
 ## Primary Viewport Targets
-The framework is set by default to constrain content at 990px and respond to smaller widths as follows.
+The framework is set by default to constrain content at 990px (not "mobile first") and respond to smaller widths as follows.
 
-* large ( >= 990px )
-* medium ( < 990px )
-* small ( < 792px )
+* large ( >= 990px ), for desktops and iPads and the like in landscape
+* medium ( < 990px ), for tablets and phablets
+* small ( < 792px ), for smart phones
 
 ### X-Large Viewports
 When necessary, x-large sizes are available. The max-width can be enlarged in increments of three columnar units (198px, the equivalent of one spine) using classes on `#binder`: .max-1188, .max-1386, .max-1584, .max-1782, .max-1980.
@@ -23,7 +23,7 @@ When `.hybrid` is assigned to #binder, each grid column is a fixed pixel width a
 When `.fluid` is assigned to `#binder`, grid columns are always percentages and bend before breaking and stacking. Fluid `.row`s are set to `width: 100%` so that  fluid layouts always expand to the full width of the `#binder`. In conjunction with the max-widths available for the `#binder`, designs can be created to fluidly fill screens up to 1980px wide. By default, _the base font size jumps up on small devices and with it, any units within `main` that are em-based._ <sup>[e.g.] (https://repo.wsu.edu/spine/1/tests/grid_fluid.html)</sup>
 
 ### Fixed
-Fixed behavior is available for designs that require consistency in proportion and relative positioning at all device sizes. Grid columns are always pixel based. The base font size of `main` remains constant. <sup>[e.g.] (https://repo.wsu.edu/spine/1/tests/grid_fixed.html)</sup>
+Fixed behavior is available for designs that require consistency in proportion and relative positioning at all device sizes. Grid columns are always pixel based and change size only once for the small view (full widths and third widths becoming 396px wide). The base font size of `main` remains constant. To minimize the distance between breakpoints, only when `.fixed` and additional view is available between medium and small that reveals the spine and "small" layouts. <sup>[e.g.] (https://repo.wsu.edu/spine/1/tests/grid_fixed.html)</sup>
 
 
 ## Targetable Sizes
