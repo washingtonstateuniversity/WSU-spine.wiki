@@ -1,4 +1,6 @@
 Welcome to the <b>WSU Spine framework</b>.
+
+Start with the [standard markup](https://github.com/washingtonstateuniversity/WSU-spine/blob/master/spine.html).
  
 ### Styles
  
