@@ -24,7 +24,7 @@ In the new WSU web standards the historic #siteID header is no longer required. 
 <header class="main-header">
 	<div class="header-group">
 		<sup class="sup-header"><a href="http://site.wsu.edu/">Sup Header</a></sup>
-		<sub class="sub-header"Sub Header</sub>
+		<sub class="sub-header">Sub Header</sub>
 	</div>
 </header>
 ...
