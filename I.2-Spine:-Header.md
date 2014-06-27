@@ -4,4 +4,4 @@ The spine leads with the standard, vertical WSU signature. The signature is repl
 
 ### Campus signatures
 
-Campus signatures for Spokane, Tri-Cities, Vancouver, Global Campus, and Extension can be assigned by attaching one of the following classes to any parent of #spine, so `html`, `body`, `#jacket`, `#binder`: .spokane-signature, .tricities-signature, .vancouver-signature, .globalcampus-signature, .extension-signature.
+Campus signatures for Spokane, Tri-Cities, Vancouver, Global Campus, and Extension can be assigned by attaching one of the following classes to any parent of #spine: .spokane-signature, .tricities-signature, .vancouver-signature, .globalcampus-signature, .extension-signature.
