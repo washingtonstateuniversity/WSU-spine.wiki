@@ -1,17 +1,32 @@
-### Responsive Sizes
+## Primary Viewport Targets
 The framework is set by default to constrain content at 990px and respond to smaller widths as follows.
 
 * large ( >= 990px )
 * medium ( < 990px )
 * small ( < 792px )
 
+### X-Large Viewports
 When necessary, x-large sizes are available. The max-width can be enlarged in increments of three columnar units (198px, the equivalent of one spine) using classes on `#binder`: .max-1188, .max-1386, .max-1584, .max-1782, .max-1980.
 
 ```html
 <div id="binder" class="hybrid max-1188">
 ```
 
-### Targetable Sizes
+## Responsive behavior
+
+In an effort to be as flexible as possible, the Spine framework supports both fixed and fluid grid behavior, as well as a hybrid that is both/and.
+
+### Hybrid <sup>e.g. (https://repo.wsu.edu/spine/1/tests/grid_fluid.html)</sup>
+Hybrid behavior is the **default**. When `.hybrid` is assigned to #binder, each grid column is a fixed pixel width above 792px wide and a fluid percentage width below. This popular approach enables designs with set, predictable dimensions on the desktop and tablets while making the full width of small devices available. By default, _the base font size jumps up on small devices and with it, any units within `main` that are em-based._
+
+### Fluid <sup>e.g. (https://repo.wsu.edu/spine/1/tests/grid_fluid.html)</sup>
+When `.fluid` is assigned to `#binder`, grid columns are always percentages and bend before breaking and stacking. Fluid `.row`s are set to `width: 100%` so that  fluid layouts always expand to the full width of the `#binder`. In conjunction with the max-widths available for the `#binder`, designs can be created to fluidly fill screens up to 1980px wide. By default, _the base font size jumps up on small devices and with it, any units within `main` that are em-based._
+
+### Fixed <sup>e.g. (https://repo.wsu.edu/spine/1/tests/grid_fixed.html)</sup>
+Fixed behavior is available for designs that require consistency in proportion and relative positioning at all device sizes. Grid columns are always pixel based. The base font size of `main` remains constant.
+
+
+## Targetable Sizes
 The Spine  framework automatically appends sizes to the `#binder` to obviate the need to write media queries. These classes, unlike the media queries, are entirely device-width agnostic. Size classes appended to `#jacket` are: .size-small ( < 396px ), .size-gt-small ( > 396px ), .size-lt-smallish ( < 694px ), .size-lt-medium ( < 792px ), .size-gt-medium ( > 792px ), .size-lt-large ( < 990px ), .size-gt-large ( > 1188px ), .size-lt-xlarge ( < 1188px ), .size-gt-xlarge ( > 1188px )
 
 ```html
