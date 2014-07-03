@@ -149,39 +149,39 @@ Gutters are the horizontal spacing between columns. Because gutters in the middl
 
 #### Margins
 
-Classes for adding margins (via padding) to complement or parallel gutters are available in several combinations. Marginalization can use the default spacing of 2ems, wide/tall (4ems), or narrow/short (1em). Top, right, bottom, and left can also be targeted individually with each of the available widths.
+Classes for adding padding to complement or parallel gutters are available in several combinations. Padding can use the default spacing of 2ems, wide/tall (4ems), or narrow/short (1em). Top, right, bottom, and left can also be targeted individually with each of the available widths.
 
 ```css
-.marginalize .column,
-.marginalized {
+.pad .column,
+.padded {
 	padding: 2em; }
 ```
 
 **Sides** (left and/or right)
 
 ```css
-.marginalize-sides.wide .column,
-.marginalized-sides.wide {
+.pad-sides.wide .column,
+.padded-sides.wide {
 	padding-left: 4em;
 	padding-right: 4em; }
-.marginalize-right.wide .column,
-.marginalized-right.wide {
+.pad-right.wide .column,
+.padded-right.wide {
 	padding-right: 4em; }
 ```
 
 **Ends** (top and/or bottom)
 
 ```css
-.marginalize-ends.tall .column,
-.marginalized-ends.tall {
+.pad-ends.tall .column,
+.padded-ends.tall {
 	padding-top: 4em;
 	padding-bottom: 4em; }
-.marginalize-top.tall .column,
-.marginalized-top.tall {
-	padding-top: 4ems; }
+.pad-top.tall .column,
+.padded-top.tall {
+	padding-top: 4em; }
 ```
 
-As usual, classes can be applied on a row or column by column basis. View all [marginalization classes](https://github.com/washingtonstateuniversity/WSU-spine/blob/master/styles/sass/skeleton/_marginalize.scss).
+As usual, classes can be applied on a row or column by column basis. View all [marginalization classes](https://github.com/washingtonstateuniversity/WSU-spine/blob/master/styles/sass/skeleton/_pad.scss).
 
 #### Equalizing
 Adding `.equalize` to a `.row` will equalize the height of each column by making them all the height of the tallest column. Equalizing is canceled in "small" device views when columns are stacked.
