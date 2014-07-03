@@ -147,7 +147,7 @@ Gutters are the horizontal spacing between columns. Because gutters in the middl
   padding-right: 0.5em; }
 ```
 
-#### Margins
+#### Padding
 
 Classes for adding padding to complement or parallel gutters are available in several combinations. Padding can use the default spacing of 2ems, wide/tall (4ems), or narrow/short (1em). Top, right, bottom, and left can also be targeted individually with each of the available widths.
 
