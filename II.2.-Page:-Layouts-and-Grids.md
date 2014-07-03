@@ -181,7 +181,7 @@ Classes for adding padding to complement or parallel gutters are available in se
 	padding-top: 4em; }
 ```
 
-As usual, classes can be applied on a row or column by column basis. View all [marginalization classes](https://github.com/washingtonstateuniversity/WSU-spine/blob/master/styles/sass/skeleton/_pad.scss).
+As usual, classes can be applied on a row or column by column basis. View all [padding classes](https://github.com/washingtonstateuniversity/WSU-spine/blob/master/styles/sass/skeleton/_pad.scss).
 
 #### Equalizing
 Adding `.equalize` to a `.row` will equalize the height of each column by making them all the height of the tallest column. Equalizing is canceled in "small" device views when columns are stacked.
