@@ -16,7 +16,7 @@ With care, each of the spine colors can be given a subtle transparency to great 
 Using the opacity attribute to achieve transparency on a crimson spine will not end well. The resulting colors are very likely to turn pink or at least be washed out, both of which are unacceptable. Therefore, to achieve transparency with a crimson spine, a `background-image` will be necessary, at least until filters like `darken` and `multiply` become widely available via CSS. When adding a spine background image, remember to account for each of the views of the spine on smaller devices.
 
 ## Cropped
-On site home pages only, the spinal column may be cropped. Adding `.cropped` to `#spine` will crop the spinal column at 198px height, just below the tools. Spine tools are still available and function identically to the full spine. The cropped spine is only "cropped" at large and x-large sizes since the spine is disclosed at smaller views.
+On site home pages only, the spinal column may be cropped. Adding `.cropped` to `#spine` will crop the spinal column at 198px height, just below the tools. Spine tools are still available and function identically to the full spine. The cropped spine is only "cropped" at large and x-large sizes since the spine is hidden at smaller views.
 
 ### Spineless
 Because the absence of the full spine opens up the 198px usually occupied by the spine, adding `.spineless` to `#binder` removes the 198px left margin on <main> to enable our layouts and grid columns to fill the full 990px or more of the #binder.
