@@ -40,3 +40,26 @@ This eases targeting various device sizes:
 ```
 
 See the "sizing" function in [ui.spine.framework.js](https://github.com/washingtonstateuniversity/WSU-spine/blob/master/scripts/ui.spine.framework.js).
+
+### Showing and Hiding
+In conjunction with the 
+
+```css
+.size-lt-small-only,
+.size-small-only,
+.size-gt-small-only,
+.size-lt-smallish-only,
+.size-smallish-only,
+.size-gt-smallish-only,
+.size-lt-medium-only,
+.size-medium-only,
+.size-gt-medium-only,
+.size-lt-large-only,
+.size-large-only,
+.size-gt-large-only,
+.size-lt-xlarge-only,
+.size-xlarge-only,
+.size-gt-xlarge-only {
+	display: none !important;
+	}
+```
