@@ -42,15 +42,13 @@ This eases targeting various device sizes:
 See the "sizing" function in [ui.spine.framework.js](https://github.com/washingtonstateuniversity/WSU-spine/blob/master/scripts/ui.spine.framework.js).
 
 ### Showing and Hiding
-In conjunction with the 
+
+Using the javascript assigned sizing attached to `#jacket`, visibility of elements can be targeted to certain views as follows. "lt" means "less than", and "gt" means "greater than".
 
 ```css
 .size-lt-small-only,
 .size-small-only,
 .size-gt-small-only,
-.size-lt-smallish-only,
-.size-smallish-only,
-.size-gt-smallish-only,
 .size-lt-medium-only,
 .size-medium-only,
 .size-gt-medium-only,
@@ -59,7 +57,15 @@ In conjunction with the
 .size-gt-large-only,
 .size-lt-xlarge-only,
 .size-xlarge-only,
-.size-gt-xlarge-only {
-	display: none !important;
-	}
+.size-gt-xlarge-only
+```
+
+Alternately, manual controls that rely only on media queries can be employed as follows.
+
+```css
+.at-medium-display-block,
+.at-medium-display-none,
+.at-small-display-block,
+.at-small-display-none,
+...etcetera
 ```
