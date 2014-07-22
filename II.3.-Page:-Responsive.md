@@ -43,7 +43,7 @@ See the "sizing" function in [ui.spine.framework.js](https://github.com/washingt
 
 ### Showing and Hiding
 
-Using the javascript assigned sizing attached to `#jacket`, visibility of elements can be targeted to certain views as follows. "lt" means "less than", and "gt" means "greater than".
+Using the dynamic, javascript dependent sizing attached to `#jacket`, the visibility of elements can be targeted to certain views as follows ("lt" means "less than", and "gt" means "greater than").
 
 ```css
 .size-lt-small-only,
