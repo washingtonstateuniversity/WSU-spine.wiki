@@ -1,5 +1,5 @@
 ## Size
-With the Spine framework, content is expected to be centered within the browser window. Accordingly, the content is wrapped in a container (#binder) with a default width of 990px. Media queries and "fixed" and "hybrid" grids assume this width for their default behavior. Additionally, extra large sizes are available by affixing one of the following classes to `#binder`:
+The Spine framework attempts to center content within the browser window. Accordingly, the content is wrapped in a container (#binder) with a default width of 990px. Media queries and "fixed" and "hybrid" grids assume this width for their default behavior. Additionally, extra large sizes are available by affixing one of the following classes to `#binder`:
 
 ```css
 .max-1188 { max-width: 1188px; }
