@@ -11,6 +11,6 @@ I am <span class="crimson-text">crimson</span>
 * Back: `.orange-back`, `.green-back`, `.blue-back`, and `.yellow-back`
 
 ### Tertiary colors
-Tertiary colors provide a whole range of tints for gray and for each secondary color. They can be assigned using the following model: `.gray-lightest-back`, `.gray-lightly-back`, `.gray-lighter-back`, `.gray-light-back`, **`.gray-back-back`**, `.gray-er-back` (accent), `.gray-dark-back`, `.gray-darker-back`, `.gray-darkest-back`.
+Tertiary colors provide a whole range of tints for gray and for each secondary color. They can be assigned using the following model: `.gray-lightest-back`, `.gray-lightly-back`, `.gray-lighter-back`, `.gray-light-back`, **`.gray-back`**, `.gray-er-back` (accent), `.gray-dark-back`, `.gray-darker-back`, `.gray-darkest-back`.
 
 View the full range of colors on the [WSU brand colors page](https://brand.wsu.edu/visual/colors/).
