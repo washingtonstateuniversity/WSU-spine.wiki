@@ -1,6 +1,6 @@
 ## WSU Colors
 
-WSU's standard primary (crimson and gray), secondary (<font color="blue">orange</font>, green, blue, and yellow), and tertiary (tints and accents) colors can be applied with a class assignment. For text color, each class is appended with a `-text`, and for background colors, each is appended with `-back`. So, `.crimson-text` or `.crimson-back`, and `.gray-text` or `.gray-back`.
+WSU's standard primary (crimson and gray), secondary (<span style="color: #8f7e35;">orange</span>, green, blue, and yellow), and tertiary (tints and accents) colors can be applied with a class assignment. For text color, each class is appended with a `-text`, and for background colors, each is appended with `-back`. So, `.crimson-text` or `.crimson-back`, and `.gray-text` or `.gray-back`.
 
 ```html
 I am <span class="crimson-text">crimson text</span>.
