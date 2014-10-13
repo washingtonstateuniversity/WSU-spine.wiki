@@ -1,3 +1,8 @@
-Colors
+WSU Colors
 
-Available spine colors are: .crimson, .gray, .gray-lightest, .gray-lightly, .gray-lighter, .gray-light, .gray-dark, .gray-darker, .gray-darkest. Colors correspond to the crimson and gray shades specified in our brand standards. Assign your preferred color class to #spine.
+WSU's standard primary (crimson and gray), secondary (orange, green, blue, and yellow), and tertiary (tints and accents) colors can be applied with a class assignment. For text color, each class is appended with a `-text`, and for background colors, each is appended with `-back`. So, `.crimson-text`, or, `.crimson-back`.
+
+```html
+I am <span class="crimson-text">crimson</span>
+<div class="crimson-back">A crimson block.</div>
+```
