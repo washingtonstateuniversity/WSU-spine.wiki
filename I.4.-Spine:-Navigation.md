@@ -2,17 +2,17 @@
 The active link should be denoted with a "current" link on the link's parent li element.
 
 ```html
-    <ul>
-			<li><a href="/">Site Home</a></li>
-			<li><a href="">Options</a>
-				<ul>
-					<li><a href="http://brand.wsu.edu/media/web/">The WSU Web Template</a></li>
-					<li><a href="http://brand.wsu.edu/media/web/web-standards">Spine standards</a></li>
-				</ul>
-			</li>
-			<li class="current"><a href="spine.html">The Spine framework</a></li>
-			<li><a href="spine.min.html">Minimal Markup</a></li>
+<ul>
+	<li><a href="/">Site Home</a></li>
+	<li><a href="">Options</a>
+		<ul>
+			<li><a href="http://brand.wsu.edu/media/web/">The WSU Web Template</a></li>
+			<li><a href="http://brand.wsu.edu/media/web/web-standards">Spine standards</a></li>
 		</ul>
+	</li>
+	<li class="current"><a href="http://about.wsu.edu">The Spine framework</a></li>
+	<li><a href="http://ucomm.wsu.edu">Minimal Markup</a></li>
+</ul>
 ```
 
 ## Overview Links
