@@ -1,3 +1,8 @@
+## Current Location
+To indicate the current location in navigation, tag the parent `li` of the current link with a `.current` class. 
+
+## Overview Links
+
 An "Overview" menu link is optional and the "Overview" text can be altered. To use a menu item as a header for subpages without itself being a link to a page, simply make the href a hash.
 
 ```html
