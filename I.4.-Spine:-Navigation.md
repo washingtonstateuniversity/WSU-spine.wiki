@@ -1,5 +1,5 @@
 ## Current Location
-The active link should be denoted with a "current" link on the link's parent li element.
+The active link should be denoted with a "current" link on the link's parent li element. Based on the location of the `.current` class, the Spine framework builds its own active branch with the navigation tree and collapses non-active branches until they are disclosed.
 
 ```html
 <ul>
