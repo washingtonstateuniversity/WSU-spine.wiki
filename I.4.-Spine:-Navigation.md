@@ -1,5 +1,5 @@
 ## Current Location
-All of a site's navigation should be present within the `.sitenav` unordered list. Denoted the current link with a `.current class on the link's parent li element. Based on the location of the `.current` class, the Spine framework tags the active branch within the navigation tree and collapses non-active branches.
+All of a site's navigation should be present within the `.sitenav` unordered list. Denoted the current link with a `.current` class on the link's parent li element. Based on the location of the `.current` class, the Spine framework tags the active branch within the navigation tree and collapses non-active branches.
 
 ```html
 <ul>
