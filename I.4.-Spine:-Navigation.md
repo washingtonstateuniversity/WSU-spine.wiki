@@ -3,8 +3,8 @@ The active link should be denoted with a "current" link on the link's parent li 
 
 ```html
 <ul>
-	<li class="current"><a href="/go">The Spine framework</a></li>
-	<li><a href="/cougs">Minimal Markup</a></li>
+	<li class="current"><a href="/go">Go</a></li>
+	<li><a href="/cougs">Cougs</a></li>
 </ul>
 ```
 
