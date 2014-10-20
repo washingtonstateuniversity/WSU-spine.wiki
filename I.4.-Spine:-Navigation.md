@@ -1,5 +1,5 @@
 ## Current Location
-To indicate the current location in navigation, tag the parent `li` of the current link with a `.current` class. 
+The active link should be denoted with a "current" link on the link's parent li element.
 
 ## Overview Links
 
