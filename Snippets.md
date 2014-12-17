@@ -2,18 +2,18 @@
 There are a few case that you will want to make adjustments to content via an ajax call.  The `spine` makes use of `$.observeDOM()` for a few reasons.  The nice thing is that it can be accessed and used as from a deployment stand point.  `$.observeDOM()` is a very useful spine feature that can be used for many things.  An example is to add a watch to the content area, lets say a multipage form for our example.  You wouldn't want to submit an empty form, so you could put
 
 ```js
-var form_clean, form;
+var post_ready, form;
 
-form_clean = true;
-form=$('main form');
+post_ready = false; //if nothing happened why post?
+form = $('main form');
 
 $.observeDOM( form, function(){
 	//you could put data checks here to and create a `var valid = false;` or such
-	form_clean = false;
+	post_ready = true;
 });
 form.on( "submit",  function(e){
 	e.preventDefault();
-	if( !form_clean ){
+	if( post_ready ){
 		$.post(form.attr('action'), form.serialize() ,function(){
 			//you callback
 		});
