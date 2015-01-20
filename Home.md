@@ -12,7 +12,7 @@ This single CSS file includes a CSS reset, default styles, responsive styles, an
  
 ### Scripts
 
-First, the Spine relies on jQuery and jQuery UI. For the time being, we're sticking with jQuery 1.x to preserve as much support for IE8 as possible. Additional scripts needed for a specific site can be added, including libraries like Modernizr.  
+First, the Spine framework relies on jQuery and jQuery UI. For the time being, we're sticking with jQuery 1.x to preserve as much support for IE8 as possible. Additional scripts needed for a specific site can be added, including libraries like Modernizr.  
 
 **Implementation**
 ```html
@@ -26,7 +26,7 @@ Secondly, we need the Spine-specific javascript.
 <script src="//repo.wsu.edu/spine/1/spine.min.js"></script>
 ```
 
-Thirdly, you may wish to alter how the spine loads.  To do so you set the options before you call the spine packages.  Look to the [JavaScript Options](https://github.com/washingtonstateuniversity/WSU-spine/wiki/III.1-Javascript:-Options) wiki page for more information.
+Thirdly, you may wish to alter how the spinal column loads.  To do so you set the options before you call the spine packages.  Look to the [JavaScript Options](https://github.com/washingtonstateuniversity/WSU-spine/wiki/III.1-Javascript:-Options) wiki page for more information.
 
 ```html
 <script type="text/javascript">
