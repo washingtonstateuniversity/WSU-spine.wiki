@@ -9,4 +9,13 @@ If there is not a widget that is covered there, you would want to load up a jQue
 #####Very Custom
 ![](http://i.gyazo.com/d48894791508807650ae529d4b6f61eb.gif)
 
+#####Extended functionality (a confirmation message)
+Not only can you alter the jQuery UI themes to look like anything you want, you can also reproduce functionality by creating reusable methods that are simple to work with.  A very simple example is [this](/washingtonstateuniversity/WSU-spine/wiki/Snippets) Which produces this simple yes not modal.
+
+
+
+
+
+
+
 If you come up with a nifty implementation, please [share it](/washingtonstateuniversity/WSU-spine/wiki/Snippets) with us.
