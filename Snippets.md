@@ -35,4 +35,81 @@ To constrain embedded videos for responsive behavior at small sizes, the followi
 }
 ```
 
+###Simple reusable confirmation modal
+####Perfect for your Custom Apps and web forms
+This modal is not only using the jQuery UI but it solves it reproduces most all of the same feature you would expect from native confirmation box (eg: you can't scroll or click anything, you are basicly frozen in place as you should be).
+```js
+(function($){
+	$.wsu_js={
+		confirmation_message:function (html_message,callback){
+			if($("#mess").length<=0){
+				$('body').append('<div id="mess">');
+			}
+			$("#mess").html( (typeof html_message === 'string' || html_message instanceof String) ? html_message : html_message.html() );
+			$( "#mess" ).dialog({
+				autoOpen: true,
+				resizable: false,
+				width: 350,
+				minHeight: 25,
+				modal: true,
+				draggable : false,
+				create:function(){
+					$('.ui-dialog-titlebar').remove();
+					$('body').css({overflow:"hidden"});
+				},
+				buttons:{
+					Yes:function(){
+						if($.isFunction(callback.yes)){
+							callback.yes();
+						}
+						$( this ).dialog( "close" );
+					},
+					No: function() {
+						if($.isFunction(callback.no)){
+							callback.no();
+						}
+						$( this ).dialog( "close" );
+					}
+				},
+				close: function() {
+					$.wsu_js.close_dialog_modle($( "#mess" ));
+				}
+			});
+		},
+		close_dialog_modle: function(jObj){
+			jObj.dialog( "destroy" );
+			jObj.remove();
+			if($(".ui-dialog.ui-widget.ui-widget-content").length<=0){
+				$('body').css({overflow:"auto"});
+			}
+		},
+	};
+})(jQuery);
+```
+
+Example usage is like this (deleting something from the DOM here in this example)
+```js
+
+$('.filter-removal').off().on('click',function(e){
+	e.preventDefault();
+	var self = $(this);
+	var area = self.closest('li');
+	$.wsu_js.confirmation_message("Are you sure?",{
+		"yes":function(){
+			area.fadeOut(350,function(){
+				area.remove();
+			});
+		},
+		"no":function(){}
+	});
+});
+
+
+
+```
+
+**Note:** you would want to not use the object straight like that 9 of 10 times, but in theory it is just copy paste ready.  
+
+
+
 ###Scratchpad
