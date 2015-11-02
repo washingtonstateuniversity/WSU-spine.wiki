@@ -34,6 +34,32 @@ To alter the text used for the "Overview" page, provide an alternate `title` att
     </li>
 ```
 
+
+Alternatively you can set the text used for the "Overview" page by provide a `data-overview` attribute.
+
+```html
+    <li>
+        <a href="http://example.com" title="Name of this section" data-overview="All pages in section">Sectional Page</a>
+        <ul>
+            <li>Subpage</li>
+            <li>Subpage</li>
+        </ul>
+    </li>
+```
+Which produces
+
+```html
+    <li>
+        <a href="" title="Name of this section" data-overview="All pages in section">Sectional Page</a>
+        <ul>
+            <li><a href="http://example.com" title="Name of this section">All pages in section</a></li>
+            <li>Subpage</li>
+            <li>Subpage</li>
+        </ul>
+    </li>
+```
+
+
 ## Special Cases
 #### Prevent the Home Link
 Having a home link is expected, standard practice. Accordingly, the Spine framework styles the first nav link by default. In special cases (such as a home page), add `.homeless` to `nav.spine-sitenav` to prevent the insertion of the home link icon.
