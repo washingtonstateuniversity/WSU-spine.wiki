@@ -39,7 +39,7 @@ This eases targeting various device sizes:
 .size-lt-large main .column { padding: 2em; } 
 ```
 
-See the "sizing" function in [ui.spine.framework.js](https://github.com/washingtonstateuniversity/WSU-spine/blob/master/scripts/ui.spine.framework.js).
+See the "sizing" function in [ui.spine.framework.js](https://github.com/washingtonstateuniversity/WSU-spine/blob/master/scripts/ui.spine.framework.js#L149).
 
 ### Showing and Hiding
 
