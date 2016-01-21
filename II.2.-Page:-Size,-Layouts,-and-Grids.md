@@ -11,6 +11,8 @@ The Spine framework attempts to center content within the browser window. Accord
 
 ## Layouts
 
+For a live example, please see the testing pages located on the [WSU repo](http://repo.wsu.edu/spine/develop/tests/columns.html).  
+
 The Spine framework includes both **layouts** with built-in logic for each breakpoint as well as a columnar **[grid](#grid)** that can be used to build custom layouts with manually controlled behavior at each break. For example, using the `.row.quarters` layout, the framework guesses that in a small view the desired behavior is that each quarter occupy a half width and so `width:50%` is applied in the _small view_ media query. In contrast, using the manual grid, `.column.three-twelfths` will also provide a quarter width column, but clearing, floats, and widths for each breakpoint require manual control with a set of [built in classes](https://github.com/washingtonstateuniversity/WSU-spine/wiki/Layouts-and-Grids#grid).
 
 Preset layouts include:
@@ -139,6 +141,8 @@ When using layouts, child columns should be numbered "column one", "column two",
 ```
 
 ### Spacing
+
+For a live example, please see the testing pages located on the [WSU repo](http://repo.wsu.edu/spine/develop/tests/spacing.html).  
 
 #### Gutters
 
