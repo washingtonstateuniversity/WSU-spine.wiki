@@ -1,4 +1,4 @@
-### Ajax handeling
+### Ajax handling
 There are a few case that you will want to make adjustments to content via an ajax call.  The `spine` makes use of `$.observeDOM()` for a few reasons.  The nice thing is that it can be accessed and used in the site UI design.  `$.observeDOM()` is a very useful spine feature that can be used for many things.  An example is to add a watch to the content area, lets say a multipage form for our example.  You wouldn't want to submit an empty form, so you could put
 
 ```js
